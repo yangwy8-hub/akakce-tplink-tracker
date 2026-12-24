@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T21:15:09.733043+00:00",
+  "timestamp": "2026-12-24T02:27:02.930233+00:00",
   "categories": {
     "路由器 Router": {
       "url": "https://www.akakce.com/router/tp-link.html",
@@ -91,7 +91,7 @@
         },
         {
           "name": "-3-li.jpg\",\"description\":\"En ucuz TP-Link Deco BE65 9300 Mbps 3\\u0027l\\u00FC Router adet fiyat\\u0131",
-          "price_text": "8.617,67 TL"
+          "price_text": "8.524,69 TL"
         },
         {
           "name": "indirimleri ka\\u00E7\\u0131rma! TP-Link Archer C50 4 Port 1200 Mbps Router \\u00F6zelliklerini incele,",
@@ -239,7 +239,7 @@
         },
         {
           "name": "cription\\&quot;:\\&quot;En ucuz TP-Link Deco BE65 9300 Mbps 3\\\\u0027l\\\\u00FC Router adet fiyat\\\\u0131",
-          "price_text": "8.617,67 TL"
+          "price_text": "8.524,69 TL"
         },
         {
           "name": "irimleri ka\\\\u00E7\\\\u0131rma! TP-Link Archer C50 4 Port 1200 Mbps Router \\\\u00F6zelliklerini incele,",
@@ -346,7 +346,7 @@
           "price_text": "3.296,33 TL"
         },
         {
-          "name": "uz 4.946 ,00 TL +163 FİYAT",
+          "name": "uz 4.946 ,00 TL +165 FİYAT",
           "price_text": "1.648,67 TL"
         },
         {
@@ -358,15 +358,15 @@
           "price_text": "9.299,54 TL"
         },
         {
-          "name": "cuz 7.919 ,10 TL +81 FİYAT",
+          "name": "cuz 7.919 ,10 TL +83 FİYAT",
           "price_text": "3.959,55 TL"
         },
         {
-          "name": "uz 3.869 ,10 TL +112 FİYAT",
+          "name": "uz 3.869 ,10 TL +115 FİYAT",
           "price_text": "1.934,55 TL"
         },
         {
-          "name": "i> 9.900 ,00 TL +42 FİYAT",
+          "name": "i> 9.900 ,00 TL +43 FİYAT",
           "price_text": "4.950,00 TL"
         },
         {
@@ -374,7 +374,7 @@
           "price_text": "2.559,67 TL"
         },
         {
-          "name": "i> 4.899 ,00 TL +49 FİYAT",
+          "name": "i> 4.899 ,00 TL +50 FİYAT",
           "price_text": "1.633,00 TL"
         },
         {
@@ -386,7 +386,7 @@
           "price_text": "3.923,00 TL"
         },
         {
-          "name": "cuz 4.769 ,10 TL +62 FİYAT",
+          "name": "cuz 4.769 ,10 TL +63 FİYAT",
           "price_text": "4.769,10 TL"
         },
         {
@@ -394,15 +394,15 @@
           "price_text": "3.929,00 TL"
         },
         {
-          "name": "cuz 2.074 ,00 TL +70 FİYAT",
+          "name": "cuz 2.074 ,00 TL +73 FİYAT",
           "price_text": "2.074,00 TL"
         },
         {
-          "name": "> 25.853 ,00 TL +18 FİYAT",
-          "price_text": "8.617,67 TL"
+          "name": "> 25.574 ,07 TL +19 FİYAT",
+          "price_text": "8.524,69 TL"
         },
         {
-          "name": "uz 15.649 ,00 TL +74 FİYAT",
+          "name": "uz 15.649 ,00 TL +75 FİYAT",
           "price_text": "5.216,33 TL"
         }
       ]
@@ -424,8 +424,305 @@
     },
     "交换机 Switch": {
       "url": "https://www.akakce.com/switch/tp-link.html",
-      "product_count": 0,
-      "products": []
+      "product_count": 74,
+      "products": [
+        {
+          "name": "ri ve Yorumları | En Ucuzu Akakçe <meta name=\"description\" content=\"En ucuz TP-Link Switch fiyatları",
+          "price_text": "277,02 TL"
+        },
+        {
+          "name": "\"En Pop\\u00FCler TP-Link Switch Fiyatlar\\u0131\",\"description\":\"En ucuz TP-Link Switch fiyatlar\\u0131",
+          "price_text": "277,02 TL"
+        },
+        {
+          "name": "ka\\u00E7\\u0131rma! TP-Link LS1005G 5 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "618,25 TL"
+        },
+        {
+          "name": "a\\u00E7\\u0131rma! TP-Link TL-SG105 5 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "835,00 TL"
+        },
+        {
+          "name": "a\\u00E7\\u0131rma! TP-Link TL-SG108 8 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "1.258,12 TL"
+        },
+        {
+          "name": "00E7\\u0131rma! TP-Link TL-SG1024D 24 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "3.955,52 TL"
+        },
+        {
+          "name": "00E7\\u0131rma! TP-Link TL-SG1016D 16 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "2.859,00 TL"
+        },
+        {
+          "name": "00E7\\u0131rma! TP-Link LS108GP 8 Port 10/100/1000 Mbps Gigabit PoE Switch \\u00F6zelliklerini incele,",
+          "price_text": "2.229,00 TL"
+        },
+        {
+          "name": "dirimleri ka\\u00E7\\u0131rma! TP-Link TL-SF1008D 8 Port 10/100 Mbps Switch \\u00F6zelliklerini incele,",
+          "price_text": "459,00 TL"
+        },
+        {
+          "name": "\\u00E7\\u0131rma! TP-Link TL-SG105E 5 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "999,00 TL"
+        },
+        {
+          "name": "ka\\u00E7\\u0131rma! TP-Link LS1008G 8 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "810,00 TL"
+        },
+        {
+          "name": "e indirimleri ka\\u00E7\\u0131rma! TP-Link LS1005 5 Port 10/100 Mbps Switch \\u00F6zelliklerini incele,",
+          "price_text": "277,02 TL"
+        },
+        {
+          "name": "7\\u0131rma! TP-Link TL-SG116P 16 Port 10/100/1000 Mbps Gigabit PoE Switch \\u00F6zelliklerini incele,",
+          "price_text": "5.185,53 TL"
+        },
+        {
+          "name": "rimleri ka\\u00E7\\u0131rma! TP-Link TL-SG105-M2 5 Port 2.5G Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "2.383,00 TL"
+        },
+        {
+          "name": "a\\u00E7\\u0131rma! TP-Link LS1016G 16 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "2.549,00 TL"
+        },
+        {
+          "name": "leri ka\\u00E7\\u0131rma! TP-Link TL-SG3428X-M2 24 Port 2.5G Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "20.986,70 TL"
+        },
+        {
+          "name": "u00E7\\u0131rma! TP-Link TL-SG1005D 5 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "599,00 TL"
+        },
+        {
+          "name": "\\u00E7\\u0131rma! TP-Link TL-SG108E 8 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "1.862,79 TL"
+        },
+        {
+          "name": "rimleri ka\\u00E7\\u0131rma! TP-Link TL-SG108-M2 8 Port 2.5G Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "3.869,10 TL"
+        },
+        {
+          "name": " ka\\u00E7\\u0131rma! TP-Link LS105G 5 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "700,66 TL"
+        },
+        {
+          "name": " ka\\u00E7\\u0131rma! TP-Link LS108G 8 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "1.029,00 TL"
+        },
+        {
+          "name": "\\u00E7\\u0131rma! TP-Link TL-SX1008 8 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "18.799,00 TL"
+        },
+        {
+          "name": "00E7\\u0131rma! TP-Link TL-SG3452P 48 Port Gigabit 10/100/1000 Mbps Switch \\u00F6zelliklerini incele,",
+          "price_text": "25.499,00 TL"
+        },
+        {
+          "name": "\\u0131rma! TP-Link TL-SG2428P 24 Port 10/100/1000 Mbps Gigabit PoE Switch \\u00F6zelliklerini incele,",
+          "price_text": "12.743,90 TL"
+        },
+        {
+          "name": "u00E7\\u0131rma! TP-Link TL-SG1008D 8 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "799,00 TL"
+        },
+        {
+          "name": "u00E7\\u0131rma! TP-Link TL-SG1048 48 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "15.886,58 TL"
+        },
+        {
+          "name": "irimleri ka\\u00E7\\u0131rma! TP-Link TL-SF1024D 24 Port 10/100 Mbps Switch \\u00F6zelliklerini incele,",
+          "price_text": "2.225,37 TL"
+        },
+        {
+          "name": "dirimleri ka\\u00E7\\u0131rma! TP-Link TL-SF1005D 5 Port 10/100 Mbps Switch \\u00F6zelliklerini incele,",
+          "price_text": "358,16 TL"
+        },
+        {
+          "name": "u00E7\\u0131rma! TP-Link TL-SG3428 24 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "9.749,00 TL"
+        },
+        {
+          "name": "0E7\\u0131rma! TP-Link TL-SG1016DE 16 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "3.579,00 TL"
+        },
+        {
+          "name": "0E7\\u0131rma! TP-Link LS1210GP 9 Port 10/100/1000 Mbps Gigabit PoE Switch \\u00F6zelliklerini incele,",
+          "price_text": "2.593,50 TL"
+        },
+        {
+          "name": "0E7\\u0131rma! TP-Link TL-SG2210MP 10 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "9.167,50 TL"
+        },
+        {
+          "name": "0E7\\u0131rma! TP-Link TL-SG1428PE 24 Port 10/100/1000 Mbps Gigabit Switch \\u00F6zelliklerini incele,",
+          "price_text": "9.999,00 TL"
+        },
+        {
+          "name": "e indirimleri ka\\u00E7\\u0131rma! TP-Link LS1008 8 Port 10/100 Mbps Switch \\u00F6zelliklerini incele,",
+          "price_text": "436,49 TL"
+        },
+        {
+          "name": "rumları | En Ucuzu Akakçe\"><meta property=\"og:description\" content=\"En ucuz TP-Link Switch fiyatları",
+          "price_text": "277,02 TL"
+        },
+        {
+          "name": "witch Fiyatlar\\\\u0131\\&quot;,\\&quot;description\\&quot;:\\&quot;En ucuz TP-Link Switch fiyatlar\\\\u0131",
+          "price_text": "277,02 TL"
+        },
+        {
+          "name": "\\u00E7\\\\u0131rma! TP-Link LS1005G 5 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "618,25 TL"
+        },
+        {
+          "name": "u00E7\\\\u0131rma! TP-Link TL-SG105 5 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "835,00 TL"
+        },
+        {
+          "name": "u00E7\\\\u0131rma! TP-Link TL-SG108 8 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "1.258,12 TL"
+        },
+        {
+          "name": "E7\\\\u0131rma! TP-Link TL-SG1024D 24 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "3.955,52 TL"
+        },
+        {
+          "name": "E7\\\\u0131rma! TP-Link TL-SG1016D 16 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "2.859,00 TL"
+        },
+        {
+          "name": "E7\\\\u0131rma! TP-Link LS108GP 8 Port 10/100/1000 Mbps Gigabit PoE Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "2.229,00 TL"
+        },
+        {
+          "name": "imleri ka\\\\u00E7\\\\u0131rma! TP-Link TL-SF1008D 8 Port 10/100 Mbps Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "459,00 TL"
+        },
+        {
+          "name": "00E7\\\\u0131rma! TP-Link TL-SG105E 5 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "999,00 TL"
+        },
+        {
+          "name": "\\u00E7\\\\u0131rma! TP-Link LS1008G 8 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "810,00 TL"
+        },
+        {
+          "name": "ndirimleri ka\\\\u00E7\\\\u0131rma! TP-Link LS1005 5 Port 10/100 Mbps Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "277,02 TL"
+        },
+        {
+          "name": "\\u0131rma! TP-Link TL-SG116P 16 Port 10/100/1000 Mbps Gigabit PoE Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "5.185,53 TL"
+        },
+        {
+          "name": "leri ka\\\\u00E7\\\\u0131rma! TP-Link TL-SG105-M2 5 Port 2.5G Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "2.383,00 TL"
+        },
+        {
+          "name": "u00E7\\\\u0131rma! TP-Link LS1016G 16 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "2.549,00 TL"
+        },
+        {
+          "name": "i ka\\\\u00E7\\\\u0131rma! TP-Link TL-SG3428X-M2 24 Port 2.5G Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "20.986,70 TL"
+        },
+        {
+          "name": "0E7\\\\u0131rma! TP-Link TL-SG1005D 5 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "599,00 TL"
+        },
+        {
+          "name": "00E7\\\\u0131rma! TP-Link TL-SG108E 8 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "1.862,79 TL"
+        },
+        {
+          "name": "leri ka\\\\u00E7\\\\u0131rma! TP-Link TL-SG108-M2 8 Port 2.5G Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "3.869,10 TL"
+        },
+        {
+          "name": "\\\\u00E7\\\\u0131rma! TP-Link LS105G 5 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "700,66 TL"
+        },
+        {
+          "name": "\\\\u00E7\\\\u0131rma! TP-Link LS108G 8 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "1.029,00 TL"
+        },
+        {
+          "name": "00E7\\\\u0131rma! TP-Link TL-SX1008 8 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "18.799,00 TL"
+        },
+        {
+          "name": "E7\\\\u0131rma! TP-Link TL-SG3452P 48 Port Gigabit 10/100/1000 Mbps Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "25.499,00 TL"
+        },
+        {
+          "name": "u0131rma! TP-Link TL-SG2428P 24 Port 10/100/1000 Mbps Gigabit PoE Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "12.743,90 TL"
+        },
+        {
+          "name": "0E7\\\\u0131rma! TP-Link TL-SG1008D 8 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "799,00 TL"
+        },
+        {
+          "name": "0E7\\\\u0131rma! TP-Link TL-SG1048 48 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "15.886,58 TL"
+        },
+        {
+          "name": "mleri ka\\\\u00E7\\\\u0131rma! TP-Link TL-SF1024D 24 Port 10/100 Mbps Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "2.225,37 TL"
+        },
+        {
+          "name": "imleri ka\\\\u00E7\\\\u0131rma! TP-Link TL-SF1005D 5 Port 10/100 Mbps Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "358,16 TL"
+        },
+        {
+          "name": "0E7\\\\u0131rma! TP-Link TL-SG3428 24 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "9.749,00 TL"
+        },
+        {
+          "name": "7\\\\u0131rma! TP-Link TL-SG1016DE 16 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "3.579,00 TL"
+        },
+        {
+          "name": "7\\\\u0131rma! TP-Link LS1210GP 9 Port 10/100/1000 Mbps Gigabit PoE Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "2.593,50 TL"
+        },
+        {
+          "name": "7\\\\u0131rma! TP-Link TL-SG2210MP 10 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "9.167,50 TL"
+        },
+        {
+          "name": "7\\\\u0131rma! TP-Link TL-SG1428PE 24 Port 10/100/1000 Mbps Gigabit Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "9.999,00 TL"
+        },
+        {
+          "name": "ndirimleri ka\\\\u00E7\\\\u0131rma! TP-Link LS1008 8 Port 10/100 Mbps Switch \\\\u00F6zelliklerini incele,",
+          "price_text": "436,49 TL"
+        },
+        {
+          "name": "ot;:[0,&quot;TP-Link Switch&quot;],&quot;description&quot;:[0,&quot;En ucuz TP-Link Switch fiyatları",
+          "price_text": "277,02 TL"
+        },
+        {
+          "name": "ya Git\" rel=\"nofollow\"> Yetkili satıcı en ucuz 758 ,00 TL +",
+          "price_text": "185,00 TL"
+        },
+        {
+          "name": "ank\" class=\"iC\" title=\"Satıcıya Git\" rel=\"nofollow\"> 825 ,00 TL +",
+          "price_text": "199,90 TL"
+        },
+        {
+          "name": "k\" class=\"iC\" title=\"Satıcıya Git\" rel=\"nofollow\"> 3.929 ,00 TL +",
+          "price_text": "199,90 TL"
+        },
+        {
+          "name": "Git\" rel=\"nofollow\"> Yetkili satıcı en ucuz 2.784 ,47 TL +",
+          "price_text": "149,00 TL"
+        },
+        {
+          "name": "k\" class=\"iC\" title=\"Satıcıya Git\" rel=\"nofollow\"> 2.883 ,00 TL +",
+          "price_text": "199,90 TL"
+        }
+      ]
     },
     "无线网卡 Kablosuz Ağ Adaptörü": {
       "url": "https://www.akakce.com/kablosuz-ag-adaptoru/tp-link.html",
