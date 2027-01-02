@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:09:58.012220+00:00",
+  "timestamp": "2027-01-02T03:20:12.943247+00:00",
   "categories": {
     "路由器 Router": {
       "url": "https://www.akakce.com/router/tp-link.html",
@@ -346,11 +346,7 @@
           "price_text": "3.093,00 TL"
         },
         {
-          "name": "Git\" rel=\"nofollow\"> Yetkili satıcı en ucuz 3.527 ,37 TL +",
-          "price_text": "149,00 TL"
-        },
-        {
-          "name": "uz 4.474 ,56 TL +117 FİYAT",
+          "name": "uz 4.474 ,56 TL +118 FİYAT",
           "price_text": "2.237,28 TL"
         },
         {
@@ -404,6 +400,10 @@
         {
           "name": "cuz 5.999 ,00 TL +31 FİYAT",
           "price_text": "2.999,50 TL"
+        },
+        {
+          "name": "cuz 3.008 ,53 TL +28 FİYAT",
+          "price_text": "3.008,53 TL"
         }
       ]
     },
@@ -1035,7 +1035,7 @@
     },
     "交换机 Switch": {
       "url": "https://www.akakce.com/switch/tp-link.html",
-      "product_count": 75,
+      "product_count": 74,
       "products": [
         {
           "name": "ri ve Yorumları | En Ucuzu Akakçe <meta name=\"description\" content=\"En ucuz TP-Link Switch fiyatları",
@@ -1326,16 +1326,12 @@
           "price_text": "300,00 TL"
         },
         {
-          "name": "Git\" rel=\"nofollow\"> Yetkili satıcı en ucuz 2.784 ,47 TL +",
-          "price_text": "149,00 TL"
-        },
-        {
           "name": "k\" class=\"iC\" title=\"Satıcıya Git\" rel=\"nofollow\"> 2.899 ,00 TL +",
           "price_text": "199,90 TL"
         },
         {
-          "name": "Git\" rel=\"nofollow\"> Yetkili satıcı en ucuz 3.898 ,81 TL +",
-          "price_text": "149,00 TL"
+          "name": "k\" class=\"iC\" title=\"Satıcıya Git\" rel=\"nofollow\"> 3.995 ,00 TL +",
+          "price_text": "199,90 TL"
         }
       ]
     },
@@ -1627,69 +1623,8 @@
     },
     "以太网卡 Ethernet Kartı": {
       "url": "https://www.akakce.com/ethernet-karti/tp-link.html",
-      "product_count": 15,
-      "products": [
-        {
-          "name": " Ucuzu Akakçe <meta name=\"description\" content=\"En ucuz TP-Link Ethernet Kartı ve Ağ Kartı fiyatları",
-          "price_text": "749,00 TL"
-        },
-        {
-          "name": "atlar\\u0131\",\"description\":\"En ucuz TP-Link Ethernet Kart\\u0131 ve A\\u011F Kart\\u0131 fiyatlar\\u0131",
-          "price_text": "749,00 TL"
-        },
-        {
-          "name": "aksit ve indirimleri ka\\u00E7\\u0131rma! TP-Link TX201 Ethernet Kart\\u0131 \\u00F6zelliklerini incele,",
-          "price_text": "868,45 TL"
-        },
-        {
-          "name": "rimleri ka\\u00E7\\u0131rma! TP-Link Archer TX50E Wi-Fi Ethernet Kart\\u0131 \\u00F6zelliklerini incele,",
-          "price_text": "1.730,72 TL"
-        },
-        {
-          "name": "sit ve indirimleri ka\\u00E7\\u0131rma! TP-Link TG-3468 Ethernet Kart\\u0131 \\u00F6zelliklerini incele,",
-          "price_text": "749,00 TL"
-        },
-        {
-          "name": " indirimleri ka\\u00E7\\u0131rma! TP-Link TX401 Gigabit Ethernet Kart\\u0131 \\u00F6zelliklerini incele,",
-          "price_text": "3.712,06 TL"
-        },
-        {
-          "name": "sit ve indirimleri ka\\u00E7\\u0131rma! TP-Link TG-3269 Ethernet Kart\\u0131 \\u00F6zelliklerini incele,",
-          "price_text": "1.510,00 TL"
-        },
-        {
-          "name": "kakçe\"><meta property=\"og:description\" content=\"En ucuz TP-Link Ethernet Kartı ve Ağ Kartı fiyatları",
-          "price_text": "749,00 TL"
-        },
-        {
-          "name": "scription\\&quot;:\\&quot;En ucuz TP-Link Ethernet Kart\\\\u0131 ve A\\\\u011F Kart\\\\u0131 fiyatlar\\\\u0131",
-          "price_text": "749,00 TL"
-        },
-        {
-          "name": "t ve indirimleri ka\\\\u00E7\\\\u0131rma! TP-Link TX201 Ethernet Kart\\\\u0131 \\\\u00F6zelliklerini incele,",
-          "price_text": "868,45 TL"
-        },
-        {
-          "name": "eri ka\\\\u00E7\\\\u0131rma! TP-Link Archer TX50E Wi-Fi Ethernet Kart\\\\u0131 \\\\u00F6zelliklerini incele,",
-          "price_text": "1.730,72 TL"
-        },
-        {
-          "name": "ve indirimleri ka\\\\u00E7\\\\u0131rma! TP-Link TG-3468 Ethernet Kart\\\\u0131 \\\\u00F6zelliklerini incele,",
-          "price_text": "749,00 TL"
-        },
-        {
-          "name": "irimleri ka\\\\u00E7\\\\u0131rma! TP-Link TX401 Gigabit Ethernet Kart\\\\u0131 \\\\u00F6zelliklerini incele,",
-          "price_text": "3.712,06 TL"
-        },
-        {
-          "name": "ve indirimleri ka\\\\u00E7\\\\u0131rma! TP-Link TG-3269 Ethernet Kart\\\\u0131 \\\\u00F6zelliklerini incele,",
-          "price_text": "1.510,00 TL"
-        },
-        {
-          "name": "ğ Kartı&quot;],&quot;description&quot;:[0,&quot;En ucuz TP-Link Ethernet Kartı ve Ağ Kartı fiyatları",
-          "price_text": "749,00 TL"
-        }
-      ]
+      "product_count": 0,
+      "products": []
     },
     "智能家居系统 Akıllı Ev Sistemleri": {
       "url": "https://akakce.com/akilli-ev-sistemleri/tp-link.html",
